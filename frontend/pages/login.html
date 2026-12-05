@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Iniciar sesión | PlayTico</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-page="login" data-root=".." class="auth-body">
+    <div id="site-header"></div>
+    <main class="auth-shell">
+      <section class="auth-panel auth-art">
+        <span class="eyebrow light">Volvé a moverte</span>
+        <h1>Tu comunidad te está esperando.</h1>
+        <p>
+          Descubrí nuevas actividades y compartí tus logros con personas cerca
+          de vos.
+        </p>
+        <div class="auth-quote">
+          “La mejor actividad es la que disfrutamos juntos.”
+        </div>
+      </section>
+      <section class="auth-panel">
+        <form class="form-card" id="login-form">
+          <a class="mobile-logo" href="../index.html"
+            ><img src="../assets/logo.svg" alt="" />PlayTico</a
+          ><span class="eyebrow">Bienvenido</span>
+          <h2>Iniciar sesión</h2>
+          <p class="muted">Usá tu cuenta para continuar.</p>
+          <label
+            >Nombre de usuario<input
+              name="username"
+              autocomplete="username"
+              required
+              placeholder="ej. josuehz" /></label
+          ><label
+            >Contraseña<input
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              placeholder="••••••••"
+          /></label>
+          <div class="form-row">
+            <label class="check"><input type="checkbox" /> Recordarme</label
+            ><a href="#">¿Olvidaste tu contraseña?</a>
+          </div>
+          <button class="button primary full" type="submit">
+            Iniciar sesión
+          </button>
+          <p class="form-switch">
+            ¿No tenés cuenta? <a href="register.html">Registrate</a>
+          </p>
+          <div class="form-notice">
+            Tu sesión se protege con una cookie segura y expira automáticamente.
+          </div>
+        </form>
+      </section>
+    </main>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="../js/app.js"></script>
+  </body>
+</html>

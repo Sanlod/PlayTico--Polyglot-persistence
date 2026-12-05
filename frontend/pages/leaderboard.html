@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Clasificación | PlayTico</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-page="leaderboard" data-root="..">
+    <div id="site-header"></div>
+    <main class="section">
+      <div class="container narrow">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Comunidad</span>
+            <h1>Tabla de posiciones</h1>
+          </div>
+          <div class="segmented">
+            <button class="active" data-ranking="historico">Histórica</button
+            ><button data-ranking="mensual">Mensual</button>
+          </div>
+        </div>
+        <div class="filters">
+          <input type="month" id="ranking-date" />
+          <select id="ranking-category">
+            <option value="general">General</option>
+            <option value="running">Corrida</option>
+            <option value="cycling">Ciclismo</option>
+            <option value="football">Fútbol</option>
+            <option value="yoga">Yoga</option>
+          </select>
+        </div>
+        <div class="podium">
+          <article class="second">
+            <span class="avatar"></span><strong>2</strong>
+            <p></p>
+            <small></small>
+          </article>
+          <article class="first">
+            <span>👑</span><span class="avatar coral"></span
+            ><strong>1</strong>
+            <p></p>
+            <small></small>
+          </article>
+          <article class="third">
+            <span class="avatar"></span><strong>3</strong>
+            <p></p>
+            <small></small>
+          </article>
+        </div>
+        <div class="content-card ranking-list" id="ranking-list"></div>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="../js/app.js"></script>
+  </body>
+</html>

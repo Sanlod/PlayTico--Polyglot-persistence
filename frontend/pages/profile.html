@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mi perfil | PlayTico</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-page="profile" data-root="..">
+    <div id="site-header"></div>
+    <main class="section">
+      <div class="container dashboard">
+        <aside class="profile-card">
+          <span class="avatar avatar-xl" id="profile-avatar">--</span>
+          <h2 id="profile-name">Cargando perfil...</h2>
+          <p id="profile-username">@usuario</p>
+          <span class="role-badge" id="profile-role">Participante</span>
+          <button class="button secondary full" id="edit-profile-button">
+            Editar perfil
+          </button>
+          <button
+            class="button secondary full"
+            id="logout-button"
+            type="button"
+          >
+            Cerrar sesión
+          </button>
+          <form class="form-card" id="profile-form" hidden>
+            <label>Nombre completo<input name="fullName" required /></label>
+            <label
+              >Fecha de nacimiento<input name="birthDate" type="date" required
+            /></label>
+            <label
+              >Avatar<input
+                type="file" id="avatar-file" accept="image/png, image/jpeg, image/webp"
+            /></label>
+            <div class="form-row">
+              <button class="button primary" type="submit">Guardar</button>
+              <button
+                class="button secondary"
+                id="cancel-profile-button"
+                type="button"
+              >
+                Cancelar
+              </button>
+            </div>
+          </form>
+        </aside>
+        <section>
+          <div class="section-heading compact">
+            <div>
+              <span class="eyebrow">Tu progreso</span>
+              <h1>Mi actividad</h1>
+            </div>
+            <form class="form-row" id="history-filter">
+              <label>Desde<input name="from" type="date" /></label>
+              <label>Hasta<input name="to" type="date" /></label>
+              <button class="button secondary" type="submit">Filtrar</button>
+            </form>
+          </div>
+          <div class="stat-grid">
+            <article>
+              <span>✓</span><strong id="history-total">0</strong
+              ><small>Actividades registradas</small>
+            </article>
+          </div>
+          <div class="content-card">
+            <h2>Historial reciente</h2>
+            <div class="timeline" id="history-list">
+              <div class="empty-state">Cargando historial...</div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="../js/app.js"></script>
+  </body>
+</html>

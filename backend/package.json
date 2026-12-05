@@ -1,0 +1,30 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:mongodb": "node scripts/test-mongodb.js",
+    "init:mongodb": "node scripts/init-mongodb.js",
+    "test:mongodb-crud": "node scripts/test-mongodb-crud.js",
+    "init:cassandra": "node scripts/init-cassandra.js",
+    "test:cassandra": "node scripts/test-cassandra.js",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed:admin": "node scripts/seed-admin.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@opensearch-project/opensearch": "^3.6.0",
+    "cassandra-driver": "^4.9.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "ioredis": "^6.0.0",
+    "mongodb": "^7.6.0",
+    "neo4j-driver": "^6.2.0"
+  }
+}

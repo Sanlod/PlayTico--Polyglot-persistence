@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Actividades deportivas y recreativas en Costa Rica."
+    />
+    <title>PlayTico | Actividades</title>
+    <link rel="icon" href="/assets/logo.svg" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="home" data-root=".">
+    <div id="site-header"></div>
+    <main>
+      <section class="hero container">
+        <div class="hero-copy">
+          <span class="eyebrow">Comunidad activa de Costa Rica</span>
+          <h1>Encontrá tu próxima actividad.</h1>
+          <p>
+            Partidos, rodadas, caminatas y clases cerca de vos. Inscribite,
+            conocé personas y seguí moviéndote.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#activities"
+              >Explorar actividades</a
+            >
+            <a class="button secondary" href="/pages/create-activity.html"
+              >Crear actividad</a
+            >
+          </div>
+          <div class="trust-row">
+            <span>✓ Cupos actualizados</span><span>✓ Comunidad local</span
+            ><span>✓ Actividades para todos</span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Buenos días, el mío">
+          <div class="sun"></div>
+          <div class="trail trail-one"></div>
+          <div class="trail trail-two"></div>
+        </div>
+      </section>
+
+      <section class="section container" id="activities">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Descubrí</span>
+            <h2>Actividades para vos</h2>
+          </div>
+          <div class="api-status" id="api-status">
+            <span></span> Comprobando API
+          </div>
+        </div>
+        <div class="filters" aria-label="Filtros de actividades">
+          <label class="search"
+            ><span>⌕</span
+            ><input
+              id="activity-search"
+              type="search"
+              placeholder="Buscar por nombre o lugar"
+          /></label>
+          <button class="chip active" data-filter="all">Todas</button>
+          <button class="chip" data-filter="running">Corrida</button>
+          <button class="chip" data-filter="football">Fútbol</button>
+          <button class="chip" data-filter="cycling">Ciclismo</button>
+          <button class="chip" data-filter="yoga">Yoga</button>
+          <label
+            style="
+              display: flex;
+              gap: 0.5rem;
+              align-items: center;
+              white-space: nowrap;
+            "
+          >
+            <span>A menos de:</span>
+            <input
+              type="number"
+              id="distance-filter"
+              placeholder="km"
+              min="1"
+              max="100"
+              style="width: 80px"
+            />
+            <span>km</span>
+          </label>
+        </div>
+        <div class="activity-grid" id="activity-grid"></div>
+      </section>
+
+      <section class="section soft-section">
+        <div class="container feature-grid">
+          <article>
+            <span class="feature-number">01</span>
+            <h3>Encontrá</h3>
+            <p>Buscá por deporte, texto o cercanía.</p>
+          </article>
+          <article>
+            <span class="feature-number">02</span>
+            <h3>Inscribite</h3>
+            <p>Consultá los cupos y reservá tu espacio.</p>
+          </article>
+          <article>
+            <span class="feature-number">03</span>
+            <h3>Conectá</h3>
+            <p>Seguí amistades y recibí recomendaciones.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

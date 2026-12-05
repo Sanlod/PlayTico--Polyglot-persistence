@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Crear cuenta | PlayTico</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-page="register" data-root=".." class="auth-body">
+    <div id="site-header"></div>
+    <main class="auth-shell">
+      <section class="auth-panel auth-art register-art">
+        <span class="eyebrow light">Sumate a PlayTico</span>
+        <h1>Más movimiento. Más comunidad.</h1>
+        <p>
+          Creá actividades, participá y encontrá gente que disfruta lo mismo que
+          vos.
+        </p>
+      </section>
+      <section class="auth-panel">
+        <form class="form-card wide" id="register-form">
+          <a class="mobile-logo" href="../index.html"
+            ><img src="../assets/logo.svg" alt="" />PlayTico</a
+          ><span class="eyebrow">Nueva cuenta</span>
+          <h2>Creá tu perfil</h2>
+          <div class="two-columns">
+            <label>Nombre completo<input name="fullName" required /></label
+            ><label>Usuario<input name="username" required /></label
+            ><label
+              >Fecha de nacimiento<input
+                name="birthDate"
+                type="date"
+                required /></label
+            ><label
+              >Avatar (URL)<input
+                input type="file" id="avatar-file" accept="image/png, image/jpeg, image/webp" /></label
+            ><label
+              >Contraseña<input
+                name="password"
+                type="password"
+                required /></label
+            ><label
+              >Confirmar contraseña<input
+                name="confirmPassword"
+                type="password"
+                required
+            /></label>
+          </div>
+          <label class="check"
+            ><input type="checkbox" required /> Acepto las normas de la
+            comunidad</label
+          ><button class="button primary full" type="submit">
+            Crear cuenta
+          </button>
+          <p class="form-switch">
+            ¿Ya tenés cuenta? <a href="login.html">Iniciá sesión</a>
+          </p>
+        </form>
+      </section>
+    </main>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="../js/app.js"></script>
+  </body>
+</html>

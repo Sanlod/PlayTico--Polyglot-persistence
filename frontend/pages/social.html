@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Comunidad | PlayTico</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-page="social" data-root="..">
+    <div id="site-header"></div>
+    <main class="section">
+      <div class="container">
+        <span class="eyebrow">Comunidad</span>
+        <h1>Lo que está pasando</h1>
+        <div class="social-layout">
+          <section class="feed" id="social-feed"></section>
+          <aside>
+            <div class="content-card">
+              <h2>Buscar personas</h2>
+              <div class="search">
+                <span>⌕</span>
+                <input
+                  id="user-search-input"
+                  type="search"
+                  placeholder="Buscar por nombre o usuario"
+                />
+              </div>
+              <div class="people-list" id="user-search-results"></div>
+            </div>
+            <div class="content-card">
+              <h2>Personas que seguís</h2>
+              <div class="people-list" id="following-users"></div>
+            </div>
+            <div class="content-card">
+              <h2>Personas sugeridas</h2>
+              <div class="people-list" id="user-suggestions"></div>
+            </div>
+            <div class="content-card">
+              <h2>Tus categorías</h2>
+              <p class="muted">
+                Elegí las categorías que querés usar para tus recomendaciones.
+              </p>
+              <div class="category-preferences" id="category-preferences"></div>
+            </div>
+            <div class="content-card" id="activity-suggestions"></div>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="../js/app.js"></script>
+  </body>
+</html>

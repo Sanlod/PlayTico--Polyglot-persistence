@@ -1,0 +1,24 @@
+services:
+  valkey-primary:
+    image: valkey/valkey:8.0-alpine
+    container_name: valkey-primary
+    command: valkey-server --requirepass ContraValk --appendonly yes
+    ports:
+      - "6379:6379"
+    volumes:
+      - valkey_primary_data:/data
+
+  valkey-replica:
+    image: valkey/valkey:8.0-alpine
+    container_name: valkey-replica
+    command: valkey-server --replicaof valkey-primary 6379 --masterauth ContraValk --requirepass ContraValk
+    ports:
+      - "6380:6379"
+    volumes:
+      - valkey_replica_data:/data
+    depends_on:
+      - valkey-primary
+
+volumes:
+  valkey_primary_data:
+  valkey_replica_data:

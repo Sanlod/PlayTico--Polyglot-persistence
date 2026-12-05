@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  memgraph-main:
+    image: memgraph/memgraph-platform
+    container_name: memgraph-main
+    ports:
+      - "7687:7687"
+      - "7444:7444"
+    networks:
+      - memgraph-net
+
+  memgraph-replica:
+    image: memgraph/memgraph-platform
+    container_name: memgraph-replica
+    ports:
+      - "7688:7687"
+      - "7445:7444"
+    networks:
+      - memgraph-net
+
+networks:
+  memgraph-net:

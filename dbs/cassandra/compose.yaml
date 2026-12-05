@@ -1,0 +1,38 @@
+services:
+
+  cassandra1:
+    image: cassandra:5.0
+    container_name: cassandra1
+    restart: unless-stopped
+    environment:
+      CASSANDRA_CLUSTER_NAME: PlayTicoCluster
+      CASSANDRA_DC: dc1
+      CASSANDRA_RACK: rack1
+      CASSANDRA_ENDPOINT_SNITCH: GossipingPropertyFileSnitch
+      MAX_HEAP_SIZE: 1G
+      HEAP_NEWSIZE: 256M
+    ports:
+      - "9042:9042"
+    volumes:
+      - cassandra1_data:/var/lib/cassandra
+
+  cassandra2:
+    image: cassandra:5.0
+    container_name: cassandra2
+    restart: unless-stopped
+    environment:
+      CASSANDRA_CLUSTER_NAME: PlayTicoCluster
+      CASSANDRA_DC: dc1
+      CASSANDRA_RACK: rack1
+      CASSANDRA_ENDPOINT_SNITCH: GossipingPropertyFileSnitch
+      CASSANDRA_SEEDS: cassandra1
+      MAX_HEAP_SIZE: 1G
+      HEAP_NEWSIZE: 256M
+    depends_on:
+      - cassandra1
+    volumes:
+      - cassandra2_data:/var/lib/cassandra
+
+volumes:
+  cassandra1_data:
+  cassandra2_data:

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Administración | PlayTico</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-page="admin" data-root="..">
+    <div id="site-header"></div>
+
+    <main class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Administración</span>
+            <h1>Panel de control</h1>
+          </div>
+          <div class="api-status" id="api-status">
+            <span></span>
+            Comprobando servicios
+          </div>
+        </div>
+
+        <div class="stat-grid admin-stats">
+          <article>
+            <span>👤</span>
+            <strong id="admin-active-users">0</strong>
+            <small>Usuarios activos</small>
+          </article>
+          <article>
+            <span>📅</span>
+            <strong id="admin-activities-total">0</strong>
+            <small>Actividades</small>
+          </article>
+          <article>
+            <span>⚑</span>
+            <strong id="admin-suspended-users">0</strong>
+            <small>Usuarios suspendidos</small>
+          </article>
+        </div>
+
+        <div class="admin-tabs">
+          <button class="active" data-tab="users">Usuarios</button>
+          <button data-tab="activities">Actividades</button>
+          <button data-tab="audit">Auditoría</button>
+        </div>
+
+        <section class="content-card tab-panel active" id="users">
+          <div class="table-heading">
+            <h2>Usuarios registrados</h2>
+            <label class="search">
+              <span>⌕</span>
+              <input
+                id="admin-user-search"
+                type="search"
+                placeholder="Buscar usuario"
+              />
+            </label>
+          </div>
+          <div class="responsive-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Usuario</th>
+                  <th>Rol</th>
+                  <th>Estado</th>
+                  <th>Acción</th>
+                </tr>
+              </thead>
+              <tbody id="admin-users-body">
+                <tr>
+                  <td colspan="4" class="empty-state">Cargando usuarios...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="content-card tab-panel" id="activities">
+          <div class="table-heading">
+            <div>
+              <h2>Moderación de actividades</h2>
+              <p>Actualizá el cupo o eliminá una actividad.</p>
+            </div>
+          </div>
+          <div class="responsive-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Actividad</th>
+                  <th>Categoría</th>
+                  <th>Fecha</th>
+                  <th>Cupo</th>
+                  <th>Acción</th>
+                </tr>
+              </thead>
+              <tbody id="admin-activities-body">
+                <tr>
+                  <td colspan="5" class="empty-state">
+                    Cargando actividades...
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="content-card tab-panel" id="audit">
+          <div class="table-heading">
+            <h2>Auditoría administrativa</h2>
+            <label>
+              Mes
+              <input id="admin-audit-month" type="month" />
+            </label>
+          </div>
+          <div class="timeline" id="admin-audit-list">
+            <p class="empty-state">Cargando auditoría...</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="../js/app.js"></script>
+  </body>
+</html>

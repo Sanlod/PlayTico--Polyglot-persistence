@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Detalle de actividad | PlayTico</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-page="activity" data-root="..">
+    <div id="site-header"></div>
+    <main>
+      <section class="detail-hero">
+        <div class="container">
+          <a class="back-link" href="../index.html">← Volver a actividades</a>
+          <div class="detail-banner">
+            <span></span>
+            <div>
+              <span class="tag"></span>
+              <h1></h1>
+              <p></p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section container detail-layout">
+        <article class="content-card">
+          <div class="fact-grid">
+            <div><small>Fecha</small><strong></strong></div>
+            <div><small>Hora</small><strong></strong></div>
+            <div><small>Ubicación</small><strong></strong></div>
+            <div><small>Dificultad</small><strong></strong></div>
+          </div>
+          <h2>Acerca de la actividad</h2>
+          <p>
+          </p>
+          <h3>Detalles de la categoría</h3>
+          <ul class="detail-list">
+            <li></li>
+            <li></li>
+            <li></li>
+          </ul>
+          <h2>Comentarios</h2>
+
+          <!-- Formulario para escribir un nuevo comentario -->
+          <form id="comment-form" class="comment-form">
+            <div class="two-columns">
+              <label
+                >Calificación
+                <select name="rating" required>
+                  <option value="5">★★★★★ (5/5)</option>
+                  <option value="4">★★★★☆ (4/5)</option>
+                  <option value="3">★★★☆☆ (3/5)</option>
+                  <option value="2">★★☆☆☆ (2/5)</option>
+                  <option value="1">★☆☆☆☆ (1/5)</option>
+                </select>
+              </label>
+            </div>
+
+            <textarea
+              name="comment"
+              rows="3"
+              required
+              placeholder="Escribí tu opinión sobre la actividad..."
+            ></textarea>
+
+            <button class="button primary" type="submit">
+              Publicar comentario
+            </button>
+          </form>
+
+          <hr style="margin: 1.5rem 0" />
+
+          <!-- Contenedor donde se listarán los comentarios dinámicos -->
+          <div id="comments-list">
+            <div class="comment">
+              <span class="avatar"></span>
+              <div>
+                <strong></strong><span class="rating"></span>
+                <p></p>
+              </div>
+            </div>
+          </div>
+        </article>
+        <aside class="booking-card">
+          <span class="eyebrow">Disponibilidad</span>
+          <div class="capacity">
+            <strong id="available-spots"></strong
+            ><span>cupos disponibles</span>
+          </div>
+          <div class="progress"><span style="width: 68%"></span></div>
+          <p></p>
+          <button class="button primary full" data-action="join">
+            Inscribirme
+          </button>
+          <hr />
+          <div class="organizer">
+            <span class="avatar"></span>
+            <div><small>Organiza</small><strong></strong></div>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="../js/app.js"></script>
+  </body>
+</html>
